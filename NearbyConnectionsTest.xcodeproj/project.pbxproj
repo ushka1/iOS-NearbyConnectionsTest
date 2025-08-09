@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BBFBEB392E47E3510069A879 /* NearbyConnections in Frameworks */ = {isa = PBXBuildFile; productRef = BBFBEB382E47E3510069A879 /* NearbyConnections */; };
+		BBFBEB3B2E47E3510069A879 /* NearbyConnectionsDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = BBFBEB3A2E47E3510069A879 /* NearbyConnectionsDynamic */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		BBFBEB1B2E47AE130069A879 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +34,22 @@
 		BBFBEB242E47AE130069A879 /* NearbyConnectionsTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NearbyConnectionsTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		BBFBEB3D2E47E54D0069A879 /* Exceptions for "NearbyConnectionsTest" folder in "NearbyConnectionsTest" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = BBFBEB092E47AE070069A879 /* NearbyConnectionsTest */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		BBFBEB0C2E47AE070069A879 /* NearbyConnectionsTest */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				BBFBEB3D2E47E54D0069A879 /* Exceptions for "NearbyConnectionsTest" folder in "NearbyConnectionsTest" target */,
+			);
 			path = NearbyConnectionsTest;
 			sourceTree = "<group>";
 		};
@@ -52,6 +70,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BBFBEB392E47E3510069A879 /* NearbyConnections in Frameworks */,
+				BBFBEB3B2E47E3510069A879 /* NearbyConnectionsDynamic in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +132,8 @@
 			);
 			name = NearbyConnectionsTest;
 			packageProductDependencies = (
+				BBFBEB382E47E3510069A879 /* NearbyConnections */,
+				BBFBEB3A2E47E3510069A879 /* NearbyConnectionsDynamic */,
 			);
 			productName = NearbyConnectionsTest;
 			productReference = BBFBEB0A2E47AE070069A879 /* NearbyConnectionsTest.app */;
@@ -195,6 +217,9 @@
 			);
 			mainGroup = BBFBEB012E47AE070069A879;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BBFBEB372E47E3510069A879 /* XCRemoteSwiftPackageReference "nearby" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BBFBEB0B2E47AE070069A879 /* Products */;
 			projectDirPath = "";
@@ -399,6 +424,7 @@
 				DEVELOPMENT_TEAM = 6V2FD486F8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NearbyConnectionsTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +454,7 @@
 				DEVELOPMENT_TEAM = 6V2FD486F8;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NearbyConnectionsTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -558,6 +585,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BBFBEB372E47E3510069A879 /* XCRemoteSwiftPackageReference "nearby" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/nearby";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BBFBEB382E47E3510069A879 /* NearbyConnections */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBFBEB372E47E3510069A879 /* XCRemoteSwiftPackageReference "nearby" */;
+			productName = NearbyConnections;
+		};
+		BBFBEB3A2E47E3510069A879 /* NearbyConnectionsDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BBFBEB372E47E3510069A879 /* XCRemoteSwiftPackageReference "nearby" */;
+			productName = NearbyConnectionsDynamic;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BBFBEB022E47AE070069A879 /* Project object */;
 }
