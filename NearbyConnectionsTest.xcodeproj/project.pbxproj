@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		BBFBEB392E47E3510069A879 /* NearbyConnections in Frameworks */ = {isa = PBXBuildFile; productRef = BBFBEB382E47E3510069A879 /* NearbyConnections */; };
-		BBFBEB3B2E47E3510069A879 /* NearbyConnectionsDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = BBFBEB3A2E47E3510069A879 /* NearbyConnectionsDynamic */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -27,6 +26,19 @@
 			remoteInfo = NearbyConnectionsTest;
 		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BBFBEB532E47ED250069A879 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		BBFBEB0A2E47AE070069A879 /* NearbyConnectionsTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NearbyConnectionsTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -71,7 +83,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				BBFBEB392E47E3510069A879 /* NearbyConnections in Frameworks */,
-				BBFBEB3B2E47E3510069A879 /* NearbyConnectionsDynamic in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,6 +109,7 @@
 				BBFBEB0C2E47AE070069A879 /* NearbyConnectionsTest */,
 				BBFBEB1D2E47AE130069A879 /* NearbyConnectionsTestTests */,
 				BBFBEB272E47AE130069A879 /* NearbyConnectionsTestUITests */,
+				BBFBEB4F2E47ED250069A879 /* Frameworks */,
 				BBFBEB0B2E47AE070069A879 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -112,6 +124,13 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		BBFBEB4F2E47ED250069A879 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -122,6 +141,7 @@
 				BBFBEB062E47AE070069A879 /* Sources */,
 				BBFBEB072E47AE070069A879 /* Frameworks */,
 				BBFBEB082E47AE070069A879 /* Resources */,
+				BBFBEB532E47ED250069A879 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -133,7 +153,6 @@
 			name = NearbyConnectionsTest;
 			packageProductDependencies = (
 				BBFBEB382E47E3510069A879 /* NearbyConnections */,
-				BBFBEB3A2E47E3510069A879 /* NearbyConnectionsDynamic */,
 			);
 			productName = NearbyConnectionsTest;
 			productReference = BBFBEB0A2E47AE070069A879 /* NearbyConnectionsTest.app */;
@@ -602,11 +621,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = BBFBEB372E47E3510069A879 /* XCRemoteSwiftPackageReference "nearby" */;
 			productName = NearbyConnections;
-		};
-		BBFBEB3A2E47E3510069A879 /* NearbyConnectionsDynamic */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = BBFBEB372E47E3510069A879 /* XCRemoteSwiftPackageReference "nearby" */;
-			productName = NearbyConnectionsDynamic;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
