@@ -15,6 +15,8 @@ class ConnectionManagerWrapper {
     init() {
         connectionManager = ConnectionManager(serviceID: serviceID, strategy: .cluster)
         connectionManager.delegate = self
+        
+        connectionManager.enableBLEV2()
     }
 }
 

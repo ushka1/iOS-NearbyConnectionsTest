@@ -9,15 +9,21 @@ import Foundation
 import NearbyConnections
 
 class AdvertiserWrapper {
-    let advertiser: Advertiser
+    private let advertiser: Advertiser
 
     init(connectionManager: ConnectionManager) {
         advertiser = Advertiser(connectionManager: connectionManager)
         advertiser.delegate = self
+    }
 
+    func startAdvertising() {
         // The endpoint info can be used to provide arbitrary information to the
         // discovering device (e.g. device name or type).
-        advertiser.startAdvertising(using: "Advertiser".data(using: .utf8)!)
+        advertiser.startAdvertising(using: "Apple Advertiser".data(using: .utf8)!)
+    }
+
+    func stopAdvertising() {
+        advertiser.stopAdvertising()
     }
 }
 

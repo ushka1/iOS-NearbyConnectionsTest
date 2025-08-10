@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import NearbyConnections
 
 class ConnectionsViewModel: ObservableObject {
     @Published var isAdvertising = false
@@ -27,24 +28,30 @@ class ConnectionsViewModel: ObservableObject {
     }
 
     func startAdvertising() {
+        advertiserWrapper.startAdvertising()
         isAdvertising = true
+        
         print("Start Advertising called")
     }
 
     func stopAdvertising() {
+        advertiserWrapper.stopAdvertising()
         isAdvertising = false
+
         print("Stop Advertising called")
     }
 
     func startDiscovery() {
+        discovererWrapper.startDiscovery()
         isDiscovering = true
+        
         print("Start Discovery called")
-        // ...
     }
 
     func stopDiscovery() {
+        discovererWrapper.stopDiscovery()
         isDiscovering = false
+        
         print("Stop Discovery called")
-        // ...
     }
 }
