@@ -7,22 +7,8 @@
 
 import SwiftUI
 
-struct ContentView: View {
-    func startAdvertising() {
-        // ...
-    }
-
-    func stopAdvertising() {
-        // ...
-    }
-
-    func startDiscovery() {
-        // ...
-    }
-
-    func stopDiscovery() {
-        // ...
-    }
+struct ConnectionsView: View {
+    @StateObject private var viewModel = ConnectionsViewModel()
 
     var body: some View {
         VStack {
@@ -37,22 +23,26 @@ struct ContentView: View {
                 VStack(spacing: 10) {
                     Text("Advertising")
                         .font(.headline)
-                    Button(action: startAdvertising) {
+                    Button(action: viewModel.startAdvertising) {
                         Label("Start Advertising", systemImage: "antenna.radiowaves.left.and.right")
                     }
-                    Button(action: stopAdvertising) {
+                    .disabled(viewModel.isAdvertising)
+                    Button(action: viewModel.stopAdvertising) {
                         Label("Stop Advertising", systemImage: "antenna.radiowaves.left.and.right.slash")
                     }
+                    .disabled(!viewModel.isAdvertising)
                 }
                 VStack(spacing: 10) {
                     Text("Discovery")
                         .font(.headline)
-                    Button(action: startDiscovery) {
+                    Button(action: viewModel.startDiscovery) {
                         Label("Start Discovery", systemImage: "eye")
                     }
-                    Button(action: stopDiscovery) {
+                    .disabled(viewModel.isDiscovering)
+                    Button(action: viewModel.stopDiscovery) {
                         Label("Stop Discovery", systemImage: "eye.slash")
                     }
+                    .disabled(!viewModel.isDiscovering)
                 }
             }
             .buttonStyle(.borderedProminent)
@@ -62,5 +52,5 @@ struct ContentView: View {
 }
 
 #Preview {
-    ContentView()
+    ConnectionsView()
 }

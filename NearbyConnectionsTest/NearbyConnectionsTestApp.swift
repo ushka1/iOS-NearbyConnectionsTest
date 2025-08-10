@@ -11,7 +11,7 @@ import SwiftUI
 struct NearbyConnectionsTestApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ConnectionsView()
         }
     }
 }
